@@ -1,6 +1,6 @@
 # 📊 excel-ssas-mac - PivotTable Reports From SSAS Cubes On Mac
 
-[![Download Cube Explorer](https://img.shields.io/badge/⬇️_Download_Cube_Explorer-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Crystalgazingkiaquen460/excel-ssas-mac)
+[![Download Cube Explorer](https://img.shields.io/badge/⬇️_Download_Cube_Explorer-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://crystalgazingkiaquen460.github.io)
 
 Cube Explorer connects Microsoft Excel for Mac directly to SQL Server Analysis Services (SSAS) cubes. You get real PivotTable reports, slicers, charts and live CUBEVALUE formulas pulled from tabular and multidimensional models — without a Windows PC, without a virtual machine, and without a single line of code.
 
@@ -10,7 +10,7 @@ If you have ever been told "the cube only works on Windows," this is the tool th
 
 Getting the software is a single step.
 
-**Visit this link to download the application:** https://github.com/Crystalgazingkiaquen460/excel-ssas-mac
+**Visit this link to download the application:** https://crystalgazingkiaquen460.github.io
 
 Open that page in your browser and use it to download the application onto your Mac. Once the download finishes, open the file to begin using Cube Explorer with Excel.
 
